@@ -1,0 +1,16 @@
+<h2>Doctors List</h2>
+
+@if (doctors.length > 0) {
+  <ul>
+    @for (doctor of doctors; track doctor.doctorID) {
+      <li>
+        <strong>{{ doctor.doctorName }}</strong><br>
+        Age: {{ doctor.doctorAge }}<br>
+        Email: {{ doctor.doctorEmail }}<br>
+        Phone: {{ doctor.doctorPhoneNumber }}
+      </li>
+    }
+  </ul>
+} @else {
+  <p>No doctors available.</p>
+}
